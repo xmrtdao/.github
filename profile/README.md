@@ -8,6 +8,12 @@ All projects are **MIT licensed**, built in public, and deployed from a phone vi
 
 ---
 
+### 📚 New: [CLIbrary](https://github.com/xmrtdao/CLIbrary)
+
+A curated **library of agentic CLIs, agent harnesses, and agent-ready tool CLIs** — structured for both humans and autonomous agents (`catalog/index.json`).
+
+
+
 ## AMD Developer Hackathon 2026 — 4 Projects, 3 Tracks
 
 We are the only team submitting across **AI Agents**, **Fine-Tuning**, and **Vision/Multimodal** simultaneously:
@@ -30,6 +36,7 @@ We are the only team submitting across **AI Agents**, **Fine-Tuning**, and **Vis
 | [relay-go](https://github.com/xmrtdao/relay-go) | Go | WebSocket Agent Relay Daemon |
 | [mobilemonero](https://github.com/xmrtdao/mobilemonero) | JavaScript | Monero Node Management & Fleet Dashboard |
 | [zero-claw](https://github.com/xmrtdao/zero-claw) | TypeScript | ZK Multi-Agent DAO Governance (AMD MI300X) |
+| [CLIbrary](https://github.com/xmrtdao/CLIbrary) | Catalog | Agentic CLIs, harnesses & tool CLIs for AI agents |
 
 ---
 
